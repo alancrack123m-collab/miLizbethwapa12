@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Mi niña Liz ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease;
+  }
+
+  h1 {
+    color: #ff4b5c;
+  }
+
+  p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff4b5c;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #ff1e3c;
+  }
+
+  .hidden {
+    display: none;
+    margin-top: 20px;
+    animation: fadeIn 1.5s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Para Liz ❤️</h1>
+  <p>
+    Si estás leyendo esto, es porque eres la persona más especial en mi vida.<br><br>
+    No soy muy bueno diciendo todo en persona… pero quería hacer algo diferente para ti.
+  </p>
+
+  <button onclick="mostrar()">Haz clic aquí wapa 💌</button>
+
+  <div id="mensaje" class="hidden">
+    <p>
+      Gracias por soportarme tanto, por tu amor, por tu forma de ser y por todo lo que compartimos.<br><br>
+      Eres mi lugar favorito.<br><br>
+      Te amo mil ocho mil❤️
+    </p>
+  </div>
+</div>
+
+<script>
+function mostrar() {
+  document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
